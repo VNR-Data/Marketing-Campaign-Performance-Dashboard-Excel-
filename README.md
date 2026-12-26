@@ -40,6 +40,7 @@ Microsoft Excel: tables, calculated columns, PivotTables, charts and slicers.
 | Spend | Revenue | Profit | ROAS | CTR | CPC | CPA | Conversions |
 |---|---|---|---|---|---|---|---|
 | $3.13M | $6.55M | $3.42M | 2.09 | 2.91% | $1.73 | $16.98 | 184.5K |
+
 ![Key_Insights](screenshots/Key_Insights.png)
 
 - **Instagram returns the most per dollar** (ROAS 2.29, CPA $15.57), followed by Facebook (2.25).
